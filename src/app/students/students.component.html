@@ -1,0 +1,25 @@
+<h2 class="text-info">Liste des étudiants</h2>
+<div class="btn-group mb-3">
+    <input type="radio" class="btn-check" name="tri" id="nom" (change)="sortByFirstName()">
+    <label class="btn btn-outline-primary" for="nom">Nom ↑</label>
+
+    <button class="btn btn-outline-secondary" (click)="reset()">Reset</button>
+</div>
+<table class="table table-striped table-hover">
+    <thead>
+        <tr class="table-primary">
+            <th>ID</th>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let student of students">
+            <td>{{student.id}}</td>
+            <td>{{student.lastname}}</td>
+            <td>{{student.firstname}}</td>
+            <td>{{student.email}}</td>
+        </tr>
+    </tbody>
+</table>
